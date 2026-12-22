@@ -1,0 +1,147 @@
+export const projectsData = [
+  {
+    id: "epic-odyssey-escape",
+    title: "Epic Odyssey Escape",
+    category: "Game Design Document",
+    accent: "#facc15",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Game Design Document yang saya buat bersama beberapa teman saya. Saya disini bertugas membuat asset.",
+      "Game ini membawa pemain untuk terus berlari tanpa henti untuk mencapai skor tertinggi dengan disuguhi beberapa rintangan untuk dilewati.",
+    ],
+    links: [{ label: "Link docs GDD Epic Odyssey Escape", url: "#" }],
+  },
+  {
+    id: "catsburg",
+    title: "Catsburg",
+    category: "Game Project",
+    accent: "#f43f5e",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Projek Game yang saya buat bersama beberapa teman saya. Disini saya bertugas sebagai project manager dan pembuatan asset. Saya juga membantu beberapa develop gamenya.",
+      "Game ini merupakan game platformer story based, yang dimana pemain akan menjadi seekor kucing yang ingin pergi untuk melihat pemandangan di kotanya. Pemain diberi objektif untuk mencapai paling atas sebuah gedung.",
+    ],
+    links: [
+      { label: "Link GDD Catsburg", url: "#" },
+      { label: "Link Github Build Game", url: "#" },
+      { label: "Link Github Game", url: "#" },
+    ],
+  },
+  {
+    id: "faith-breaker",
+    title: "Faith Breaker",
+    category: "Top Down 2D RPG",
+    accent: "#4ade80",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      'Game top down 2D RPG yang dikerjakan untuk kontes "Pixel Game Jam (2025)", bercerita tentang budaya Indonesia terutama dukun, dimana player membasmi dukun yang dihadirkan di boss stage dengan penekanan pada boss behaviour yang menarik.',
+    ],
+    links: [{ label: "Link Itch.io", url: "#" }],
+  },
+  {
+    id: "bail-force",
+    title: "BAIL FORCE",
+    category: "2D Roguelite platformer",
+    accent: "#facc15",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Sebagai assistant programmer, saya ikut terlibat langsung mengembangkan game ini dengan mendevelop UI/UX main menu, level select, dan character select screen.",
+      "Saya juga membantu menguji fitur-fitur yang telah dikembangkan sebelum game dipublikasikan.",
+    ],
+    links: [{ label: "Link Steam", url: "#" }],
+  },
+  {
+    id: "courier-on-duel",
+    title: "COURIER ON DUEL",
+    category: "2D Game Platformer",
+    accent: "#f43f5e",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Projek game untuk tugas akhir yang merepresentasikan lika-liku pekerjaan kurir antar di Indonesia, mulai dari environment hingga kondisi yang memengaruhi persentase keberhasilan pemain.",
+      "Terdapat multiple dialogue sequence yang merepresentasikan dialog antara kurir dan penerima paket.",
+    ],
+    links: [{ label: "Link Itch.io", url: "#" }],
+  },
+  {
+    id: "old-town-brawl",
+    title: "Old Town Brawl",
+    category: "3D Action RPG",
+    accent: "#4ade80",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Game Action RPG yang dikerjakan melalui Agate Game Developer Professional Program dalam tim berisi 3 Artist dan 5 Programmer.",
+      "Saya mendevelop pergerakan character, mengimplementasikan data player, membuat save system, serta mengatur penggunaan particle system di Unity.",
+    ],
+    links: [{ label: "Link Itch.io", url: "#" }],
+  },
+  {
+    id: "food-locker",
+    title: "FoodLocker / Yum Yum!",
+    category: "Prototype Mobile App",
+    accent: "#facc15",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Prototype aplikasi FoodLocker / Yum Yum! dimana pengguna dapat menyimpan bahan makanan yang ada di dapur untuk mendapatkan rekomendasi menu dari bahan yang tersedia.",
+    ],
+    links: [{ label: "Link Figma FoodLocker", url: "#" }],
+  },
+  {
+    id: "golitech",
+    title: "Golitech",
+    category: "Gaming gear website",
+    accent: "#f43f5e",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Website gaming gear yang menjual berbagai kebutuhan gamer sekaligus website resmi merek tersebut berisi katalog produk penjualan, lokasi toko, dan informasi lainnya.",
+    ],
+    links: [
+      { label: "Link Prototype Golitech (Figma)", url: "#" },
+      { label: "Link Github Golitech", url: "#" },
+    ],
+  },
+  {
+    id: "calm",
+    title: "CALM",
+    category: "Website prototype",
+    accent: "#4ade80",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Prototype website “Calm” untuk membuat janji temu dengan psikolog, dilengkapi fitur artikel dan halaman profil untuk memudahkan pengguna.",
+    ],
+    links: [{ label: "Link Figma Calm", url: "#" }],
+  },
+  {
+    id: "binus-bcs",
+    title: "Redesign Binus BCS",
+    category: "Website Prototype",
+    accent: "#facc15",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Prototype kolaborasi untuk memperbarui UI & UX web BCS Binus agar lebih modern dan memudahkan pengguna mendaftar maupun mengurus mata kuliah mereka.",
+    ],
+    links: [{ label: "Link Figma Binus BCS", url: "#" }],
+  },
+  {
+    id: "image-converter",
+    title: "Image Converter",
+    category: "Webbased small project",
+    accent: "#4ade80",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "Aplikasi berbasis web untuk mengonversi warna gambar yang dipilih menjadi grayscale maupun blur.",
+    ],
+    links: [{ label: "Link Github Image Converter", url: "#" }],
+  },
+  {
+    id: "solar-system",
+    title: "Solar System",
+    category: "3D Animation with ThreeJS",
+    accent: "#c084fc",
+    image: "/src/assets/8419a8ad1c2f3f244f5f9e2c34149562.jpg",
+    description: [
+      "3D Animation yang dibuat menggunakan HTML, CSS, dan JS dengan library ThreeJS.",
+      "Mendemonstrasikan tata surya dengan planet yang mengorbit matahari serta roket yang dapat dikendalikan.",
+    ],
+    links: [{ label: "Link Github Solar System", url: "#" }],
+  },
+];

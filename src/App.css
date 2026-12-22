@@ -1,0 +1,115 @@
+.container{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;  /* satu kolom fleksibel */      /* auto kiri-kanan = di tengah */
+    padding: 48px 0;
+}
+
+.container > *{
+    grid-column: 2;  /* semua anak container menempati kolom ke-2 */
+}
+
+/* ---- GREETING ---- */
+.greeting-card{
+    min-height: 220px;
+    display: flex;
+    align-items: center;      /* tengah vertikal */
+    justify-content: center;  /* tengah horizontal */
+    background-color: #d0d0d0;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.greeting-card h2{
+    font-size: 64px;
+    font-weight: 800;
+}
+
+/* #greeting-text{
+    display: inline-block;    /* wajib, agar transform bisa bekerja pada span */
+    /* transition: opacity 0.4s, transform 0.4s;
+}
+
+#greeting-text.fade-out{
+    opacity: 0;
+    transform: translateY(10px);
+} */ 
+
+.cursor{
+    display: inline-block;
+    width: 4px;
+    height: 0.9em;
+    margin-left: 6px;
+    background-color: currentColor;      /* ikut warna teks */
+    animation: blink 1s steps(1) infinite;
+}
+
+/* ---- NAME CARD ---- */
+.myself{
+    display: grid;
+    grid-template-columns: 1fr 200px;  /* teks fleksibel | foto 200px */
+    gap: 24px;
+    padding: 32px;
+    background-color: grey;
+    border-radius: 8px;
+}
+
+.name_display h1{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.name_display p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ---- FOTO OVERLAP ---- */
+.my_image{
+    position: relative;      /* supaya z-index berlaku */
+    z-index: 1;              /* foto di atas greeting card */
+    align-self: start;       /* tempel di atas, jangan di tengah */
+    margin-top: -80px;       /* tarik ke atas = menumpuk */
+    width: 200px;
+    height: 200px;
+}
+
+.my_image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 4px solid #fff;  /* opsional: bingkai putih biar menonjol */
+}
+
+.myskill{
+    background-color: cyan;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill_display{
+    font-size: 18px;
+    justify-content: center;
+}
+
+.skill_list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.language_skill{
+    font-size: 13px;
+}
+
+.technology_skill{
+    font-size: 13px;
+}
+
+
+@keyframes blink{
+    50%{ opacity: 0; }
+}
